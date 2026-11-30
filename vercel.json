@@ -12,6 +12,17 @@
       "permanent": true
     },
     {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "toolboxy.vercel.app"
+        }
+      ],
+      "destination": "https://toolboxy.xyz/",
+      "permanent": true
+    },
+    {
       "source": "/:path*",
       "has": [
         {
